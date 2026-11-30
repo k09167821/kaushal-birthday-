@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MY ROYAL 19TH BIRTHDAY – KAUSHAL KUMAR</title>
+<meta name="theme-color" content="#07040f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E👑%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url("static/fonts/Poppins-Regular.woff") format("woff")}
+@font-face{font-family:Poppins;font-weight:600 700;font-display:swap;src:url("static/fonts/Poppins-Bold.woff") format("woff")}
+@font-face{font-family:Cinzel;font-weight:400 900;font-display:swap;src:url("static/fonts/Lora-Variable.woff") format("woff")}
+@font-face{font-family:"Noto Serif Devanagari";font-weight:400 700;font-display:swap;src:local("Nirmala UI"),local("Mangal"),local("Noto Serif Devanagari")}
+</style>
+<style>:root{--gold:#f5c542;--gold2:#ffe39a;--purple:#6b2fd0;--blue:#2ea8ff;--bg:#07040f}</style>
+<link rel="stylesheet" href="static/css/style.css">
+</head>
+<body class="locked">
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="three" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="loader" role="status" aria-live="polite"><div class="crown">👑</div><p>Loading the celebration…</p></div>
+
+<!-- ============ GRAND OPENING ============ -->
+<section id="intro" aria-label="Opening">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="door l"></div><div class="door r"></div>
+  <div class="lines">
+    <p class="il">EVERY GREAT STORY HAS A BEAUTIFUL BEGINNING…</p>
+    <p class="il">13 JANUARY – A SPECIAL DAY</p>
+  </div>
+  <div id="reveal">
+    <h2>HAPPY 19TH BIRTHDAY</h2>
+    <h1 class="gold">KAUSHAL KUMAR</h1>
+    <button id="enter" class="btn big" type="button">ENTER THE CELEBRATION</button>
+  </div>
+  <button id="skip" class="skip" type="button">Skip intro ›</button>
+</section>
+
+<nav class="nav" aria-label="Sections">
+  <a href="#home">Home</a><a href="#shayari">Shayari</a><a href="#gifts">Gifts</a><a href="#gallery">Gallery</a>
+  <a href="#journey">Journey</a><a href="#surprises">Surprises</a><a href="#finale">Finale</a>
+</nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div id="balloons" aria-hidden="true"></div>
+  <div class="hero-grid">
+    <figure class="portrait rv">
+      <div class="pframe"><img src="static/images/profile.jpg" alt="KAUSHAL KUMAR – royal birthday portrait" fetchpriority="high"></div>
+      <figcaption>👑 KAUSHAL KUMAR</figcaption>
+    </figure>
+    <div class="hero-text rv">
+      <p class="eyebrow">MY ROYAL 19TH BIRTHDAY</p>
+      <h3 class="thisday">THIS IS MY DAY</h3>
+      <h1 class="gold name">KAUSHAL KUMAR</h1>
+      <p class="tag">19 YEARS OF DREAMS, COURAGE AND NEW BEGINNINGS.</p>
+      <p class="hint">🎂 Cake par tap karo ya button dabao — 19 candles jalenge!</p>
+    </div>
+  </div>
+
+  <div class="cake-wrap rv">
+    <div id="cakeStage" class="stage3d" role="button" tabindex="0" aria-label="Light the 19 candles on the birthday cake"><div class="tilt"><div id="cake" class="cake"></div></div></div>
+    <div class="row">
+      <button id="lightBtn" class="btn" type="button">🕯️ Light the 19 candles</button>
+      <button id="blowBtn" class="btn ghost" type="button">💨 Blow them out</button>
+    </div>
+    <div id="wishCard" class="glass wish" aria-live="polite">Make a wish… ✨</div>
+  </div>
+</section>
+
+<!-- ============ SHAYARI ============ -->
+<section id="shayari" class="sec">
+  <h2 class="gold sh">मेरी अपनी शायरी</h2>
+  <div class="glass shayari">
+    <p class="sl">उन्नीस बरस की राह चला, हर मोड़ से कुछ सीख लिया,</p><p class="sl">गिरकर भी जो उठ खड़ा हुआ, उसने ही जीना सीख लिया।</p><p class="sl">आँखों में सपनों की लौ है, हौसलों में आसमान,</p><p class="sl">ख़ुद्दारी मेरी दौलत है, और मेहनत मेरी पहचान।</p><p class="sl">संघर्षों ने तराशा मुझको, वक़्त ने मुझे निखार दिया,</p><p class="sl">आज नया अध्याय खुला है, ख़ुद से मैंने क़रार किया।</p><p class="sl">उम्मीद की इस रोशनी में, कल का सूरज मेरा है,</p><p class="sl">कौशल हूँ मैं, हुनर है मेरा, हर नया सवेरा मेरा है।</p>
+    <p class="sig">— KAUSHAL KUMAR</p>
+  </div>
+</section>
+
+<!-- ============ GIFT ROOM ============ -->
+<section id="gifts" class="sec">
+  <h2 class="gold sh">THE GIFT ROOM</h2>
+  <p class="sub">हर गिफ़्ट पर टैप करो — <span id="giftCount">0</span>/10 खुले</p>
+  <div class="gifts">
+    
+    <button class="gift p0" style="--c1:#111111;--c2:#f5c542" data-i="0" type="button" aria-label="सफलता गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">🏆</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">सफलता</span>
+    </button>
+    
+    <button class="gift p1" style="--c1:#ff6fb1;--c2:#6b2fd0" data-i="1" type="button" aria-label="ख़ुशी गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">😊</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">ख़ुशी</span>
+    </button>
+    
+    <button class="gift p2" style="--c1:#1b2a8a;--c2:#2ea8ff" data-i="2" type="button" aria-label="सपने गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">🌠</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">सपने</span>
+    </button>
+    
+    <button class="gift p3" style="--c1:#b3122e;--c2:#f5c542" data-i="3" type="button" aria-label="आत्मविश्वास गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">🦁</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">आत्मविश्वास</span>
+    </button>
+    
+    <button class="gift p4" style="--c1:#0f5a37;--c2:#f5c542" data-i="4" type="button" aria-label="धन-दौलत गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">💰</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">धन-दौलत</span>
+    </button>
+    
+    <button class="gift p5" style="--c1:#0b6e7a;--c2:#2ea8ff" data-i="5" type="button" aria-label="रोमांच गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">🧭</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">रोमांच</span>
+    </button>
+    
+    <button class="gift p6" style="--c1:#ff8a3d;--c2:#ff4f9a" data-i="6" type="button" aria-label="दोस्ती गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">🤝</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">दोस्ती</span>
+    </button>
+    
+    <button class="gift p7" style="--c1:#1f8a4c;--c2:#e9ffe9" data-i="7" type="button" aria-label="सेहत गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">💪</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">सेहत</span>
+    </button>
+    
+    <button class="gift p8" style="--c1:#8a0f2a;--c2:#ffb3c6" data-i="8" type="button" aria-label="प्यार और सम्मान गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">❤️</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">प्यार और सम्मान</span>
+    </button>
+    
+    <button class="gift p9" style="--c1:#4b1fa8;--c2:#f5c542" data-i="9" type="button" aria-label="उज्ज्वल भविष्य गिफ़्ट खोलो">
+      <span class="gem" aria-hidden="true">🌅</span>
+      <span class="glid"><i class="bow"></i></span><span class="gbox"></span>
+      <span class="gname">उज्ज्वल भविष्य</span>
+    </button>
+    
+  </div>
+  <div id="giftMsg" class="glass giftmsg" aria-live="polite">कोई भी गिफ़्ट चुनो 🎁</div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery" class="sec">
+  <h2 class="gold sh">ROYAL GALLERY</h2>
+  <div class="slider">
+    <button class="arr" id="gPrev" type="button" aria-label="Previous photo">‹</button>
+    <div class="track" id="track">
+      
+      <figure class="frame" data-src="static/images/poster.jpg" data-cap="Royal Birthday Poster">
+        <button type="button" class="open" aria-label="View Royal Birthday Poster full screen"><img loading="lazy" src="static/images/poster.jpg" alt="Royal Birthday Poster"></button>
+        
+        <figcaption>Royal Birthday Poster</figcaption>
+      </figure>
+      
+      <figure class="frame" data-src="static/images/profile.jpg" data-cap="My Royal Portrait">
+        <button type="button" class="open" aria-label="View My Royal Portrait full screen"><img loading="lazy" src="static/images/profile.jpg" alt="My Royal Portrait"></button>
+        
+        <figcaption>My Royal Portrait</figcaption>
+      </figure>
+      
+      <figure class="frame empty"  data-cap="Yahan apni photo lagao">
+        <div class="ph"><span>＋</span><small>Yahan apni photo lagao</small></div>
+        <figcaption>Yahan apni photo lagao</figcaption>
+      </figure>
+      
+      <figure class="frame empty"  data-cap="Yahan apni photo lagao">
+        <div class="ph"><span>＋</span><small>Yahan apni photo lagao</small></div>
+        <figcaption>Yahan apni photo lagao</figcaption>
+      </figure>
+      
+      <figure class="frame empty"  data-cap="Yahan apni photo lagao">
+        <div class="ph"><span>＋</span><small>Yahan apni photo lagao</small></div>
+        <figcaption>Yahan apni photo lagao</figcaption>
+      </figure>
+      
+      <figure class="frame empty"  data-cap="Yahan apni photo lagao">
+        <div class="ph"><span>＋</span><small>Yahan apni photo lagao</small></div>
+        <figcaption>Yahan apni photo lagao</figcaption>
+      </figure>
+      
+    </div>
+    <button class="arr" id="gNext" type="button" aria-label="Next photo">›</button>
+  </div>
+</section>
+<div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button id="lbClose" type="button" aria-label="Close">✕</button>
+  <button id="lbPrev" type="button" aria-label="Previous">‹</button>
+  <img id="lbImg" alt=""><p id="lbCap"></p>
+  <button id="lbNext" type="button" aria-label="Next">›</button>
+</div>
+
+<!-- ============ JOURNEY ============ -->
+<section id="journey" class="sec">
+  <h2 class="gold sh">MY LIFE &amp; DREAMS</h2>
+  <ol class="timeline">
+    
+    <li class="tcard rv glass"><span class="when">____</span><h3>My Beginning</h3><p>यहाँ अपनी शुरुआत की कहानी लिखो। (config.py में बदलो)</p></li>
+    
+    <li class="tcard rv glass"><span class="when">____</span><h3>My Childhood</h3><p>यहाँ बचपन की कोई ख़ास याद लिखो।</p></li>
+    
+    <li class="tcard rv glass"><span class="when">____</span><h3>My Journey</h3><p>यहाँ अब तक का अपना सफ़र लिखो।</p></li>
+    
+    <li class="tcard rv glass"><span class="when">____</span><h3>My Dreams</h3><p>यहाँ अपने सबसे बड़े सपने लिखो।</p></li>
+    
+    <li class="tcard rv glass"><span class="when">____</span><h3>My Struggles</h3><p>यहाँ उन चुनौतियों के बारे में लिखो जिनसे तुमने सीखा।</p></li>
+    
+    <li class="tcard rv glass"><span class="when">____</span><h3>My Future</h3><p>यहाँ आने वाले कल की अपनी योजनाएँ लिखो।</p></li>
+    
+    <li class="tcard rv glass"><span class="when">13 JANUARY</span><h3>My New Chapter at 19</h3><p>19 साल पूरे हुए। एक नया अध्याय शुरू होता है।</p></li>
+    
+  </ol>
+</section>
+
+<!-- ============ SURPRISES ============ -->
+<section id="surprises" class="sec">
+  <h2 class="gold sh">GRAND SURPRISES</h2>
+  <div class="grid3">
+    <div class="glass card">
+      <h3>⏳ अगला जन्मदिन</h3>
+      <div id="count" class="count" aria-live="off"></div>
+    </div>
+    <div class="glass card">
+      <h3>💌 Birthday Wish Generator</h3>
+      <p id="wishOut" class="wishout" aria-live="polite">Button dabao, nayi wish paao.</p>
+      <button id="wishBtn" class="btn" type="button">✨ New Wish</button>
+    </div>
+    <div class="glass card">
+      <h3>🎆 Celebration &amp; Magic</h3>
+      <div class="row">
+        <button id="partyBtn" class="btn" type="button" aria-pressed="false">🎉 Celebration Mode</button>
+        <button id="magicBtn" class="btn ghost" type="button">🪄 Magical Surprise</button>
+      </div>
+      <p id="magicOut" class="wishout" aria-live="polite"></p>
+    </div>
+  </div>
+  <h3 class="sub">Birthday Cards — टैप करके पलटो</h3>
+  <div class="cards">
+    
+    <button class="bcard" type="button" aria-label="Birthday card 1"><span class="in"><span class="f">💌<br>Card 1</span><span class="b">जन्मदिन मुबारक हो KAUSHAL KUMAR! तुम्हारा हर सपना हक़ीक़त बने।</span></span></button>
+    
+    <button class="bcard" type="button" aria-label="Birthday card 2"><span class="in"><span class="f">💌<br>Card 2</span><span class="b">19 साल की ये दहलीज़ तुम्हारे लिए नई उड़ान लेकर आए।</span></span></button>
+    
+    <button class="bcard" type="button" aria-label="Birthday card 3"><span class="in"><span class="f">💌<br>Card 3</span><span class="b">Happy 19TH Birthday KAUSHAL KUMAR! Keep dreaming. Keep growing. Keep shining.</span></span></button>
+    
+    <button class="bcard" type="button" aria-label="Birthday card 4"><span class="in"><span class="f">💌<br>Card 4</span><span class="b">तुम्हारी मेहनत और हौसला तुम्हें बहुत आगे ले जाएँगे। जन्मदिन की ढेर सारी शुभकामनाएँ!</span></span></button>
+    
+  </div>
+</section>
+
+<!-- ============ FINALE ============ -->
+<section id="finale" class="sec finale">
+  <div id="fin" class="finale-text" aria-live="polite">
+    <p class="fl">19 YEARS COMPLETED…</p>
+    <p class="fl">A NEW CHAPTER BEGINS…</p>
+    <p class="fl">KEEP DREAMING. KEEP GROWING. KEEP SHINING.</p>
+    <h2 class="fl big3d">HAPPY 19TH BIRTHDAY<br>KAUSHAL KUMAR!</h2>
+  </div>
+  <button id="finBtn" class="btn big" type="button">👑 Begin the Royal Finale</button>
+</section>
+</main>
+<footer>Made with ❤️ for KAUSHAL KUMAR · 13 JANUARY</footer>
+
+<!-- ============ MUSIC DOCK ============ -->
+<div id="dock" class="dock glass" role="group" aria-label="Music controls">
+  <button id="playBtn" type="button" aria-label="Play music" aria-pressed="false">▶</button>
+  <canvas id="viz" width="120" height="34" aria-hidden="true"></canvas>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <button id="muteBtn" type="button" aria-label="Mute" aria-pressed="false">🔊</button>
+  <input id="vol" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Volume">
+</div>
+
+<script>window.CFG = {"age": 19, "birth_day": 13, "birth_month": 1, "date": "13 JANUARY", "gallery": [{"caption": "Royal Birthday Poster", "src": "images/poster.jpg"}, {"caption": "My Royal Portrait", "src": "images/profile.jpg"}, {"caption": "Yahan apni photo lagao", "src": ""}, {"caption": "Yahan apni photo lagao", "src": ""}, {"caption": "Yahan apni photo lagao", "src": ""}, {"caption": "Yahan apni photo lagao", "src": ""}], "gifts": [{"c1": "#111111", "c2": "#f5c542", "emoji": "\ud83c\udfc6", "msg": "\u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0940 \u092e\u0947\u0939\u0928\u0924 \u0915\u093e \u0939\u0930 \u0915\u0926\u092e \u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u092e\u0902\u091c\u093c\u093f\u0932 \u0915\u0947 \u0914\u0930 \u0915\u093c\u0930\u0940\u092c \u0932\u0947 \u091c\u093e \u0930\u0939\u093e \u0939\u0948\u0964 \u0938\u092b\u0932\u0924\u093e \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930 \u0915\u0930 \u0930\u0939\u0940 \u0939\u0948!", "pattern": 0, "title": "\u0938\u092b\u0932\u0924\u093e"}, {"c1": "#ff6fb1", "c2": "#6b2fd0", "emoji": "\ud83d\ude0a", "msg": "\u0939\u0930 \u0938\u0941\u092c\u0939 \u092e\u0941\u0938\u094d\u0915\u093e\u0928 \u0932\u0947\u0915\u0930 \u0906\u090f \u0914\u0930 \u0939\u0930 \u0936\u093e\u092e \u0938\u0941\u0915\u0942\u0928\u0964 \u0924\u0941\u092e \u0939\u092e\u0947\u0936\u093e \u0916\u0941\u0936 \u0930\u0939\u094b!", "pattern": 1, "title": "\u0916\u093c\u0941\u0936\u0940"}, {"c1": "#1b2a8a", "c2": "#2ea8ff", "emoji": "\ud83c\udf20", "msg": "\u091c\u094b \u0938\u092a\u0928\u0947 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0940 \u0906\u0901\u0916\u094b\u0902 \u092e\u0947\u0902 \u0939\u0948\u0902, \u0935\u0947 \u090f\u0915 \u0926\u093f\u0928 \u0939\u0915\u093c\u0940\u0915\u093c\u0924 \u092c\u0928\u0947\u0902\u0917\u0947\u0964 \u0909\u0928\u094d\u0939\u0947\u0902 \u0915\u092d\u0940 \u091b\u094b\u091f\u093e \u092e\u0924 \u0938\u092e\u091d\u0928\u093e\u0964", "pattern": 2, "title": "\u0938\u092a\u0928\u0947"}, {"c1": "#b3122e", "c2": "#f5c542", "emoji": "\ud83e\udd81", "msg": "\u0916\u093c\u0941\u0926 \u092a\u0930 \u092d\u0930\u094b\u0938\u093e \u0930\u0916\u094b, \u092f\u0939\u0940 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0940 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u0940 \u0924\u093e\u0915\u093c\u0924 \u0939\u0948\u0964", "pattern": 3, "title": "\u0906\u0924\u094d\u092e\u0935\u093f\u0936\u094d\u0935\u093e\u0938"}, {"c1": "#0f5a37", "c2": "#f5c542", "emoji": "\ud83d\udcb0", "msg": "\u092e\u0947\u0939\u0928\u0924 \u0915\u0940 \u0915\u092e\u093e\u0908 \u0938\u0947 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0940 \u0924\u093f\u091c\u094b\u0930\u0940 \u092d\u0940 \u092d\u0930\u0947 \u0914\u0930 \u0926\u093f\u0932 \u092d\u0940\u0964", "pattern": 4, "title": "\u0927\u0928-\u0926\u094c\u0932\u0924"}, {"c1": "#0b6e7a", "c2": "#2ea8ff", "emoji": "\ud83e\udded", "msg": "\u0928\u0908 \u0930\u093e\u0939\u0947\u0902, \u0928\u090f \u0938\u092b\u093c\u0930 \u0914\u0930 \u0922\u0947\u0930 \u0938\u093e\u0930\u0940 \u092f\u093e\u0926\u0917\u093e\u0930 \u0915\u0939\u093e\u0928\u093f\u092f\u093e\u0901 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930 \u0915\u0930 \u0930\u0939\u0940 \u0939\u0948\u0902\u0964", "pattern": 5, "title": "\u0930\u094b\u092e\u093e\u0902\u091a"}, {"c1": "#ff8a3d", "c2": "#ff4f9a", "emoji": "\ud83e\udd1d", "msg": "\u0938\u091a\u094d\u091a\u0947 \u0926\u094b\u0938\u094d\u0924 \u0939\u0930 \u0938\u092b\u093c\u0930 \u0915\u094b \u0916\u093c\u0942\u092c\u0938\u0942\u0930\u0924 \u092c\u0928\u093e \u0926\u0947\u0924\u0947 \u0939\u0948\u0902\u0964 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0947 \u0906\u0938\u092a\u093e\u0938 \u0939\u092e\u0947\u0936\u093e \u0905\u092a\u0928\u094b\u0902 \u0915\u093e \u0938\u093e\u0925 \u0930\u0939\u0947\u0964", "pattern": 6, "title": "\u0926\u094b\u0938\u094d\u0924\u0940"}, {"c1": "#1f8a4c", "c2": "#e9ffe9", "emoji": "\ud83d\udcaa", "msg": "\u0924\u0902\u0926\u0941\u0930\u0941\u0938\u094d\u0924 \u0936\u0930\u0940\u0930 \u0914\u0930 \u0936\u093e\u0902\u0924 \u092e\u0928, \u092f\u0939\u0940 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u0924\u094b\u0939\u092b\u093c\u093e \u0939\u0948\u0964", "pattern": 7, "title": "\u0938\u0947\u0939\u0924"}, {"c1": "#8a0f2a", "c2": "#ffb3c6", "emoji": "\u2764\ufe0f", "msg": "\u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u0905\u092a\u0928\u094b\u0902 \u0915\u093e \u092d\u0930\u092a\u0942\u0930 \u092a\u094d\u092f\u093e\u0930 \u0914\u0930 \u0926\u0941\u0928\u093f\u092f\u093e \u0915\u093e \u0938\u092e\u094d\u092e\u093e\u0928 \u092e\u093f\u0932\u0947\u0964", "pattern": 8, "title": "\u092a\u094d\u092f\u093e\u0930 \u0914\u0930 \u0938\u092e\u094d\u092e\u093e\u0928"}, {"c1": "#4b1fa8", "c2": "#f5c542", "emoji": "\ud83c\udf05", "msg": "\u0906\u0928\u0947 \u0935\u093e\u0932\u093e \u0915\u0932 \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u093e \u0939\u0948\u0964 \u091a\u092e\u0915\u0924\u0947 \u0930\u0939\u094b, \u0906\u0917\u0947 \u092c\u0922\u093c\u0924\u0947 \u0930\u0939\u094b!", "pattern": 9, "title": "\u0909\u091c\u094d\u091c\u094d\u0935\u0932 \u092d\u0935\u093f\u0937\u094d\u092f"}], "messages": ["\u091c\u0928\u094d\u092e\u0926\u093f\u0928 \u092e\u0941\u092c\u093e\u0930\u0915 \u0939\u094b KAUSHAL KUMAR! \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u093e \u0939\u0930 \u0938\u092a\u0928\u093e \u0939\u0915\u093c\u0940\u0915\u093c\u0924 \u092c\u0928\u0947\u0964", "19 \u0938\u093e\u0932 \u0915\u0940 \u092f\u0947 \u0926\u0939\u0932\u0940\u091c\u093c \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0947 \u0932\u093f\u090f \u0928\u0908 \u0909\u0921\u093c\u093e\u0928 \u0932\u0947\u0915\u0930 \u0906\u090f\u0964", "Happy 19TH Birthday KAUSHAL KUMAR! Keep dreaming. Keep growing. Keep shining.", "\u0924\u0941\u092e\u094d\u0939\u093e\u0930\u0940 \u092e\u0947\u0939\u0928\u0924 \u0914\u0930 \u0939\u094c\u0938\u0932\u093e \u0924\u0941\u092e\u094d\u0939\u0947\u0902 \u092c\u0939\u0941\u0924 \u0906\u0917\u0947 \u0932\u0947 \u091c\u093e\u090f\u0901\u0917\u0947\u0964 \u091c\u0928\u094d\u092e\u0926\u093f\u0928 \u0915\u0940 \u0922\u0947\u0930 \u0938\u093e\u0930\u0940 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0901!", "\u0906\u091c \u0915\u093e \u0926\u093f\u0928 \u0938\u093f\u0930\u094d\u092b\u093c \u0924\u0941\u092e\u094d\u0939\u093e\u0930\u093e \u0939\u0948\u0964 \u0916\u0941\u0932\u0915\u0930 \u091c\u093f\u092f\u094b, \u0926\u093f\u0932 \u0938\u0947 \u092e\u0941\u0938\u094d\u0915\u0941\u0930\u093e\u0913!", "\u0928\u092f\u093e \u0938\u093e\u0932, \u0928\u0908 \u0909\u092e\u094d\u092e\u0940\u0926\u0947\u0902, \u0928\u092f\u093e \u091c\u094b\u0936\u0964 \u092c\u0927\u093e\u0908 \u0939\u094b KAUSHAL KUMAR!"], "music": {"bpm": 104, "volume": 0.6}, "name": "KAUSHAL KUMAR", "poster": "images/poster.jpg", "profile_photo": "images/profile.jpg", "shayari": ["\u0909\u0928\u094d\u0928\u0940\u0938 \u092c\u0930\u0938 \u0915\u0940 \u0930\u093e\u0939 \u091a\u0932\u093e, \u0939\u0930 \u092e\u094b\u0921\u093c \u0938\u0947 \u0915\u0941\u091b \u0938\u0940\u0916 \u0932\u093f\u092f\u093e,", "\u0917\u093f\u0930\u0915\u0930 \u092d\u0940 \u091c\u094b \u0909\u0920 \u0916\u0921\u093c\u093e \u0939\u0941\u0906, \u0909\u0938\u0928\u0947 \u0939\u0940 \u091c\u0940\u0928\u093e \u0938\u0940\u0916 \u0932\u093f\u092f\u093e\u0964", "\u0906\u0901\u0916\u094b\u0902 \u092e\u0947\u0902 \u0938\u092a\u0928\u094b\u0902 \u0915\u0940 \u0932\u094c \u0939\u0948, \u0939\u094c\u0938\u0932\u094b\u0902 \u092e\u0947\u0902 \u0906\u0938\u092e\u093e\u0928,", "\u0916\u093c\u0941\u0926\u094d\u0926\u093e\u0930\u0940 \u092e\u0947\u0930\u0940 \u0926\u094c\u0932\u0924 \u0939\u0948, \u0914\u0930 \u092e\u0947\u0939\u0928\u0924 \u092e\u0947\u0930\u0940 \u092a\u0939\u091a\u093e\u0928\u0964", "\u0938\u0902\u0918\u0930\u094d\u0937\u094b\u0902 \u0928\u0947 \u0924\u0930\u093e\u0936\u093e \u092e\u0941\u091d\u0915\u094b, \u0935\u0915\u093c\u094d\u0924 \u0928\u0947 \u092e\u0941\u091d\u0947 \u0928\u093f\u0916\u093e\u0930 \u0926\u093f\u092f\u093e,", "\u0906\u091c \u0928\u092f\u093e \u0905\u0927\u094d\u092f\u093e\u092f \u0916\u0941\u0932\u093e \u0939\u0948, \u0916\u093c\u0941\u0926 \u0938\u0947 \u092e\u0948\u0902\u0928\u0947 \u0915\u093c\u0930\u093e\u0930 \u0915\u093f\u092f\u093e\u0964", "\u0909\u092e\u094d\u092e\u0940\u0926 \u0915\u0940 \u0907\u0938 \u0930\u094b\u0936\u0928\u0940 \u092e\u0947\u0902, \u0915\u0932 \u0915\u093e \u0938\u0942\u0930\u091c \u092e\u0947\u0930\u093e \u0939\u0948,", "\u0915\u094c\u0936\u0932 \u0939\u0942\u0901 \u092e\u0948\u0902, \u0939\u0941\u0928\u0930 \u0939\u0948 \u092e\u0947\u0930\u093e, \u0939\u0930 \u0928\u092f\u093e \u0938\u0935\u0947\u0930\u093e \u092e\u0947\u0930\u093e \u0939\u0948\u0964"], "tagline": "19 YEARS OF DREAMS, COURAGE AND NEW BEGINNINGS.", "theme": {"bg": "#07040f", "blue": "#2ea8ff", "gold": "#f5c542", "gold_soft": "#ffe39a", "purple": "#6b2fd0"}, "timeline": [{"text": "\u092f\u0939\u093e\u0901 \u0905\u092a\u0928\u0940 \u0936\u0941\u0930\u0941\u0906\u0924 \u0915\u0940 \u0915\u0939\u093e\u0928\u0940 \u0932\u093f\u0916\u094b\u0964 (config.py \u092e\u0947\u0902 \u092c\u0926\u0932\u094b)", "title": "My Beginning", "when": "____"}, {"text": "\u092f\u0939\u093e\u0901 \u092c\u091a\u092a\u0928 \u0915\u0940 \u0915\u094b\u0908 \u0916\u093c\u093e\u0938 \u092f\u093e\u0926 \u0932\u093f\u0916\u094b\u0964", "title": "My Childhood", "when": "____"}, {"text": "\u092f\u0939\u093e\u0901 \u0905\u092c \u0924\u0915 \u0915\u093e \u0905\u092a\u0928\u093e \u0938\u092b\u093c\u0930 \u0932\u093f\u0916\u094b\u0964", "title": "My Journey", "when": "____"}, {"text": "\u092f\u0939\u093e\u0901 \u0905\u092a\u0928\u0947 \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u0947 \u0938\u092a\u0928\u0947 \u0932\u093f\u0916\u094b\u0964", "title": "My Dreams", "when": "____"}, {"text": "\u092f\u0939\u093e\u0901 \u0909\u0928 \u091a\u0941\u0928\u094c\u0924\u093f\u092f\u094b\u0902 \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u0932\u093f\u0916\u094b \u091c\u093f\u0928\u0938\u0947 \u0924\u0941\u092e\u0928\u0947 \u0938\u0940\u0916\u093e\u0964", "title": "My Struggles", "when": "____"}, {"text": "\u092f\u0939\u093e\u0901 \u0906\u0928\u0947 \u0935\u093e\u0932\u0947 \u0915\u0932 \u0915\u0940 \u0905\u092a\u0928\u0940 \u092f\u094b\u091c\u0928\u093e\u090f\u0901 \u0932\u093f\u0916\u094b\u0964", "title": "My Future", "when": "____"}, {"text": "19 \u0938\u093e\u0932 \u092a\u0942\u0930\u0947 \u0939\u0941\u090f\u0964 \u090f\u0915 \u0928\u092f\u093e \u0905\u0927\u094d\u092f\u093e\u092f \u0936\u0941\u0930\u0942 \u0939\u094b\u0924\u093e \u0939\u0948\u0964", "title": "My New Chapter at 19", "when": "13 JANUARY"}]};</script>
+
+
+<script src="static/js/music.js"></script>
+<script src="static/js/main.js"></script>
+</body>
+</html>
